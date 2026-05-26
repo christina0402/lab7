@@ -1,4 +1,3 @@
-# lab7
 # BlockProcessor
 
 ## Опис проєкту
